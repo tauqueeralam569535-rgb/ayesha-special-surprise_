@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Surprise for Ayesha</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px;
+font-family:Georgia,'Times New Roman',serif;background:linear-gradient(145deg,#fff0f3,#fce4ec 55%,#f8dce8);color:#6d4050}
+.card{width:min(100%,440px);text-align:center;background:rgba(255,255,255,.78);padding:42px 25px;border:1px solid #fff;border-radius:28px;box-shadow:0 18px 55px rgba(130,65,90,.13)}
+.small{font:12px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#b77991}
+h1{font-size:clamp(34px,9vw,48px);font-weight:normal;margin:17px 0 12px;color:#9b536d}
+p{font:16px/1.8 Arial,sans-serif;color:#795968}
+.flower{font-size:34px;margin:15px}
+button{border:0;border-radius:30px;padding:15px 27px;background:#b96d88;color:white;font-size:15px;cursor:pointer;box-shadow:0 7px 18px #b96d8833}
+#note{display:none;margin-top:25px;padding-top:22px;border-top:1px solid #efd6df}
+#note h2{font-weight:normal;color:#9b536d}
+.heart{color:#c36b87}
+</style>
+</head>
+<body>
+<main class="card">
+<div class="small">A little surprise</div>
+<div class="flower">🌷</div>
+<h1>Hey, Ayesha!</h1>
+<p>I made this little page just for you.<br>There’s something I’ve been wanting to tell you…</p>
+<button id="open" onclick="document.getElementById('note').style.display='block';this.style.display='none'">Open your surprise ♡</button>
+<section id="note">
+<h2>Something from my heart</h2>
+<p>You make ordinary moments feel a little more special. I really enjoy talking to you, and I wanted to be honest about how I feel.</p>
+<h2>Would you like to give us a chance? <span class="heart">♡</span></h2>
+<p>No pressure—whatever your answer is, I’ll respect it.</p>
+<button onclick="this.textContent='That means a lot to me! ♡';this.disabled=true">Yes, I'd love to! ♡</button>
+</section>
+</main>
+</body>
+</html>
